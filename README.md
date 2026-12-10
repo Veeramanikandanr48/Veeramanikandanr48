@@ -39,7 +39,7 @@
 
 Live snapshot of my external pull requests (auto-updated).
 
-**Summary:** 20 merged · 17 open · 8 closed (external repositories)
+**Summary:** 20 merged · 16 open · 9 closed (external repositories)
 
 **Merged**
 
@@ -58,10 +58,9 @@ Live snapshot of my external pull requests (auto-updated).
 
 | Repository | Pull Requests | Details |
 | --- | --- | --- |
-| [storybookjs/storybook](https://github.com/storybookjs/storybook) | [#37533](https://github.com/storybookjs/storybook/pull/37533) | Core: Fix Angular single story hoisting |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [#8225](https://github.com/heygen-com/hyperframes/pull/8225) | fix(cli): avoid NaN dimensions for invalid composition sizes |
+| [storybookjs/storybook](https://github.com/storybookjs/storybook) | [#37533](https://github.com/storybookjs/storybook/pull/37533) | Core: Fix Angular single story hoisting |
 | [cornerstonejs/cornerstone3D](https://github.com/cornerstonejs/cornerstone3D) | [#3093](https://github.com/cornerstonejs/cornerstone3D/pull/3093) · [#3095](https://github.com/cornerstonejs/cornerstone3D/pull/3095) · [#3096](https://github.com/cornerstonejs/cornerstone3D/pull/3096) · [#3094](https://github.com/cornerstonejs/cornerstone3D/pull/3094) | fix(nifti-volume-loader): use DICOM [row, column] order for PixelSpacing; test(adapters): verify 16-bit SEG labels survive in-plane reorientation; +2 more |
-| [MassiveMarketManager/MassiveMarketManager-MMM](https://github.com/MassiveMarketManager/MassiveMarketManager-MMM) | [#81](https://github.com/MassiveMarketManager/MassiveMarketManager-MMM/pull/81) | fix: replace Vite template title and favicon |
 | [vercel/next.js](https://github.com/vercel/next.js) | [#102221](https://github.com/vercel/next.js/pull/102221) · [#102039](https://github.com/vercel/next.js/pull/102039) | fix: encode forwarded server action worker pathname; Stop the agent upgrade from inheriting the CLI's NODE_ENV |
 | [vercel/swr-site](https://github.com/vercel/swr-site) | [#673](https://github.com/vercel/swr-site/pull/673) · [#672](https://github.com/vercel/swr-site/pull/672) · [#669](https://github.com/vercel/swr-site/pull/669) · [#670](https://github.com/vercel/swr-site/pull/670) · [#668](https://github.com/vercel/swr-site/pull/668) · [#667](https://github.com/vercel/swr-site/pull/667) · [#666](https://github.com/vercel/swr-site/pull/666) | Document preload error handling; Document suspense error handling in error handling guide; +5 more |
 | [cloud-carbon-footprint/cloud-carbon-footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint) | [#1396](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint/pull/1396) | fix(aws): stop getQueryByInterval from looping forever |
@@ -70,6 +69,7 @@ Live snapshot of my external pull requests (auto-updated).
 
 | Repository | Pull Requests | Details |
 | --- | --- | --- |
+| [MassiveMarketManager/MassiveMarketManager-MMM](https://github.com/MassiveMarketManager/MassiveMarketManager-MMM) | [#81](https://github.com/MassiveMarketManager/MassiveMarketManager-MMM/pull/81) | fix: replace Vite template title and favicon |
 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | [#34281](https://github.com/lingdojo/kana-dojo/pull/34281) · [#34271](https://github.com/lingdojo/kana-dojo/pull/34271) | content: add new japan fact (#34273); theme: add new Kumo Sky theme |
 | [codepawl/crucible](https://github.com/codepawl/crucible) | [#2780](https://github.com/codepawl/crucible/pull/2780) · [#2793](https://github.com/codepawl/crucible/pull/2793) · [#2768](https://github.com/codepawl/crucible/pull/2768) · [#2670](https://github.com/codepawl/crucible/pull/2670) | Add timed spawn and enable for physics bodies (#2767); Check rotation keyframes in GLB export (#2382); +2 more |
 | [JoshAtticus/meower-svelte](https://github.com/JoshAtticus/meower-svelte) | [#27](https://github.com/JoshAtticus/meower-svelte/pull/27) | fix: disable enter-to-send on coarse pointer devices |
@@ -77,7 +77,7 @@ Live snapshot of my external pull requests (auto-updated).
 
 [All pull requests →](https://github.com/pulls?q=is%3Apr+author%3AVeeramanikandanr48)
 
-<sub>Last updated: 2026-12-09 11:53 UTC</sub>
+<sub>Last updated: 2026-12-10 03:30 UTC</sub>
 <!-- CONTRIBUTIONS:END -->
 
 ## Tech stack
