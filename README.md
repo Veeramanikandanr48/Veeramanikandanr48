@@ -39,7 +39,7 @@
 
 Live snapshot of my external pull requests (auto-updated).
 
-**Summary:** 20 merged · 16 open · 9 closed (external repositories)
+**Summary:** 20 merged · 15 open · 10 closed (external repositories)
 
 **Merged**
 
@@ -58,7 +58,6 @@ Live snapshot of my external pull requests (auto-updated).
 
 | Repository | Pull Requests | Details |
 | --- | --- | --- |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [#8225](https://github.com/heygen-com/hyperframes/pull/8225) | fix(cli): avoid NaN dimensions for invalid composition sizes |
 | [storybookjs/storybook](https://github.com/storybookjs/storybook) | [#37533](https://github.com/storybookjs/storybook/pull/37533) | Core: Fix Angular single story hoisting |
 | [cornerstonejs/cornerstone3D](https://github.com/cornerstonejs/cornerstone3D) | [#3093](https://github.com/cornerstonejs/cornerstone3D/pull/3093) · [#3095](https://github.com/cornerstonejs/cornerstone3D/pull/3095) · [#3096](https://github.com/cornerstonejs/cornerstone3D/pull/3096) · [#3094](https://github.com/cornerstonejs/cornerstone3D/pull/3094) | fix(nifti-volume-loader): use DICOM [row, column] order for PixelSpacing; test(adapters): verify 16-bit SEG labels survive in-plane reorientation; +2 more |
 | [vercel/next.js](https://github.com/vercel/next.js) | [#102221](https://github.com/vercel/next.js/pull/102221) · [#102039](https://github.com/vercel/next.js/pull/102039) | fix: encode forwarded server action worker pathname; Stop the agent upgrade from inheriting the CLI's NODE_ENV |
@@ -69,6 +68,7 @@ Live snapshot of my external pull requests (auto-updated).
 
 | Repository | Pull Requests | Details |
 | --- | --- | --- |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [#8225](https://github.com/heygen-com/hyperframes/pull/8225) | fix(cli): avoid NaN dimensions for invalid composition sizes |
 | [MassiveMarketManager/MassiveMarketManager-MMM](https://github.com/MassiveMarketManager/MassiveMarketManager-MMM) | [#81](https://github.com/MassiveMarketManager/MassiveMarketManager-MMM/pull/81) | fix: replace Vite template title and favicon |
 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | [#34281](https://github.com/lingdojo/kana-dojo/pull/34281) · [#34271](https://github.com/lingdojo/kana-dojo/pull/34271) | content: add new japan fact (#34273); theme: add new Kumo Sky theme |
 | [codepawl/crucible](https://github.com/codepawl/crucible) | [#2780](https://github.com/codepawl/crucible/pull/2780) · [#2793](https://github.com/codepawl/crucible/pull/2793) · [#2768](https://github.com/codepawl/crucible/pull/2768) · [#2670](https://github.com/codepawl/crucible/pull/2670) | Add timed spawn and enable for physics bodies (#2767); Check rotation keyframes in GLB export (#2382); +2 more |
@@ -77,7 +77,7 @@ Live snapshot of my external pull requests (auto-updated).
 
 [All pull requests →](https://github.com/pulls?q=is%3Apr+author%3AVeeramanikandanr48)
 
-<sub>Last updated: 2026-12-17 06:26 UTC</sub>
+<sub>Last updated: 2026-12-17 13:40 UTC</sub>
 <!-- CONTRIBUTIONS:END -->
 
 ## Tech stack
