@@ -58,9 +58,9 @@ Live snapshot of my external pull requests (auto-updated).
 
 | Repository | Pull Requests | Details |
 | --- | --- | --- |
+| [vercel/next.js](https://github.com/vercel/next.js) | [#102039](https://github.com/vercel/next.js/pull/102039) · [#102221](https://github.com/vercel/next.js/pull/102221) | Stop the agent upgrade from inheriting the CLI's NODE_ENV; fix: encode forwarded server action worker pathname |
 | [storybookjs/storybook](https://github.com/storybookjs/storybook) | [#37533](https://github.com/storybookjs/storybook/pull/37533) | Core: Fix Angular single story hoisting |
 | [cornerstonejs/cornerstone3D](https://github.com/cornerstonejs/cornerstone3D) | [#3093](https://github.com/cornerstonejs/cornerstone3D/pull/3093) · [#3095](https://github.com/cornerstonejs/cornerstone3D/pull/3095) · [#3096](https://github.com/cornerstonejs/cornerstone3D/pull/3096) · [#3094](https://github.com/cornerstonejs/cornerstone3D/pull/3094) | fix(nifti-volume-loader): use DICOM [row, column] order for PixelSpacing; test(adapters): verify 16-bit SEG labels survive in-plane reorientation; +2 more |
-| [vercel/next.js](https://github.com/vercel/next.js) | [#102221](https://github.com/vercel/next.js/pull/102221) · [#102039](https://github.com/vercel/next.js/pull/102039) | fix: encode forwarded server action worker pathname; Stop the agent upgrade from inheriting the CLI's NODE_ENV |
 | [vercel/swr-site](https://github.com/vercel/swr-site) | [#673](https://github.com/vercel/swr-site/pull/673) · [#672](https://github.com/vercel/swr-site/pull/672) · [#669](https://github.com/vercel/swr-site/pull/669) · [#670](https://github.com/vercel/swr-site/pull/670) · [#668](https://github.com/vercel/swr-site/pull/668) · [#667](https://github.com/vercel/swr-site/pull/667) · [#666](https://github.com/vercel/swr-site/pull/666) | Document preload error handling; Document suspense error handling in error handling guide; +5 more |
 | [cloud-carbon-footprint/cloud-carbon-footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint) | [#1396](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint/pull/1396) | fix(aws): stop getQueryByInterval from looping forever |
 
@@ -77,7 +77,7 @@ Live snapshot of my external pull requests (auto-updated).
 
 [All pull requests →](https://github.com/pulls?q=is%3Apr+author%3AVeeramanikandanr48)
 
-<sub>Last updated: 2026-12-19 05:38 UTC</sub>
+<sub>Last updated: 2026-12-19 12:40 UTC</sub>
 <!-- CONTRIBUTIONS:END -->
 
 ## Tech stack
